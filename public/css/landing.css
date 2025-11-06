@@ -1,0 +1,31 @@
+.icon-caption {
+    font-size: 12px;
+}
+
+.link-to {
+    transition: .1s ease-in-out;
+    color: var(--themeProjectPrimary);
+    &:hover {
+        color: var(--themeProjectSecondary);
+    }
+}
+
+@media screen and (max-width:992px) {
+    .three-card-layout {
+        flex-wrap: wrap;
+    }
+
+    .achievement {
+        flex-wrap: wrap;
+    }
+
+    .container-partner {
+        justify-content: start !important;
+    }
+
+    .prestation {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+}
+

@@ -1,0 +1,281 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+:root {
+    --themeProjectPrimary: #d8b800;
+    --themeProjectPrimaryHighlight: #d8c13c;
+    --themeProjectPrimaryLight: #e9d563;
+    --themeProjectPrimaryShadow: #b99f0b;
+    --themeProjectPrimaryDark: #a38c09;
+    --themeProjectSecondary: #b22222;
+    --themeProjectSecondaryhighlight: #bd2d2d;
+    --themeProjectSecondaryLight: #ca3c3c;
+    --themeProjectSecondaryShadow: #a11a1a;
+    --themeProjectSecondaryDark: #931515;
+    --themeProjectAccent: #212121;
+    --themeProjectText: #1c1c1c;
+    --themeProjectBackground: #fff;
+    --themeProjectGrey: #f2f4f6;
+}
+
+.bg-primary {
+    background-color: var(--themeProjectPrimary) !important;
+}
+.bg-primary-highlight {
+    background-color: var(--themeProjectPrimaryHighlight);
+}
+.bg-primary-light {
+    background-color: var(--themeProjectPrimaryLight);
+}
+.bg-primary-shadow {
+    background-color: var(--themeProjectPrimaryShadow);
+}
+.bg-primary-dark {
+    background-color: var(--themeProjectPrimaryDark);
+}
+.bg-secondary {
+    background-color: var(--themeProjectSecondary) !important;
+}
+.bg-secondary-highlight {
+    background-color: var(--themeProjectSecondaryhighlight);
+}
+.bg-secondary-light {
+    background-color: var(--themeProjectSecondaryLight);
+}
+.bg-secondary-shadow {
+    background-color: var(--themeProjectSecondaryShadow);
+}
+.bg-secondary-dark {
+    background-color: var(--themeProjectSecondaryDark);
+}
+.bg-accent {
+    background-color: var(--themeProjectAccent) !important;
+}
+.bg-bg {
+    background-color: var(--themeProjectBackground);
+}
+.bg-grey {
+    background-color: var(--themeProjectGrey);
+}
+
+.text-primary {
+    color: var(--themeProjectPrimary) !important;
+}
+.text-primary-highlight {
+    color: var(--themeProjectPrimaryHighlight);
+}
+.text-primary-light {
+    color: var(--themeProjectPrimaryLight);
+}
+.text-primary-shadow {
+    color: var(--themeProjectPrimaryShadow);
+}
+.text-primary-dark {
+    color: var(--themeProjectPrimaryDark);
+}
+.text-secondary {
+    color: var(--themeProjectSecondary) !important;
+}
+.text-secondary-highlight {
+    color: var(--themeProjectSecondaryhighlight);
+}
+.text-secondary-light {
+    color: var(--themeProjectSecondaryLight);
+}
+.text-secondary-shadow {
+    color: var(--themeProjectSecondaryShadow);
+}
+.text-secondary-dark {
+    color: var(--themeProjectSecondaryDark);
+}
+.text-accent {
+    color: var(--themeProjectAccent);
+}
+.text-bg {
+    color: var(--themeProjectBackground);
+}
+
+.border-primary {
+    border-color: var(--themeProjectPrimary) !important;
+}
+.border-primary-highlight {
+    border-color: var(--themeProjectPrimaryHighlight);
+}
+.border-primary-light {
+    border-color: var(--themeProjectPrimaryLight);
+}
+.border-primary-shadow {
+    border-color: var(--themeProjectPrimaryShadow);
+}
+.border-primary-dark {
+    border-color: var(--themeProjectPrimaryDark);
+}
+.border-secondary {
+    border-color: var(--themeProjectSecondary) !important;
+}
+.border-secondary-highlight {
+    border-color: var(--themeProjectSecondaryhighlight);
+}
+.border-secondary-light {
+    border-color: var(--themeProjectSecondaryLight);
+}
+.border-secondary-shadow {
+    border-color: var(--themeProjectSecondaryShadow);
+}
+.border-secondary-dark {
+    border-color: var(--themeProjectSecondaryDark);
+}
+.border-accent {
+    border-color: var(--themeProjectAccent);
+}
+.border-bg {
+    border-color: var(--themeProjectBackground);
+}
+
+.shadow-md {
+    box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.1);
+    -webkit-box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.1);
+    -moz-box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    min-height: 70px;
+}
+
+.btn {
+    white-space: nowrap;
+}
+
+.btn-primary {
+    background-color: var(--themeProjectPrimary);
+    border-color: var(--themeProjectPrimary);
+    &:hover {
+        background-color: var(--themeProjectSecondary);
+        border-color: var(--themeProjectSecondary);
+    }
+}
+
+.fs-caption {
+    font-size: 12px;
+}
+
+.nav-link {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--themeProjectBackground);
+    &:hover {
+        color: var(--themeProjectPrimary);
+    }
+}
+
+.navbar-nav .nav-item.dropdown .nav-link {
+    color: var(--themeProjectBackground);
+}
+
+.dropdown-menu {
+    border: none;
+    background-color: var(--themeProjectAccent);
+}
+
+.navbar-nav .nav-item.dropdown:hover .nav-link,
+.navbar-nav .nav-item.dropdown:focus .nav-link {
+    color: var(--themeProjectPrimary) !important;
+}
+
+.dropdown-item {
+    color: var(--themeProjectBackground);
+    &:hover {
+        background-color: var(--themeProjectPrimaryLight);
+    }
+}
+
+.navbar-toggler {
+    background-color: var(--themeProjectPrimary) !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+.img-partner {
+    height: 50px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(
+        --themeProjectPrimary
+    ) !important;
+    color: white !important; 
+    box-shadow: none !important; 
+}
+
+.accordion-button:focus {
+    outline: none !important;
+    z-index: 1;
+    /* box-shadow: 0 0 5px var(--themeProjectPrimary) !important; */
+    box-shadow: none;
+}
+
+.accordion-button:hover {
+    background-color: var(--themeProjectPrimaryHighlight) !important;
+    border-color: var(--themeProjectPrimaryHighlight) !important;
+    color: var(--themeProjectBackground);
+}
+
+.footer-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.brand-wrap-footer {
+    border-right: 5px solid var(--themeProjectPrimary);
+}
+
+.text-ly {
+    flex-direction: column;
+}
+
+.carousel-item {
+    min-height: 300px;
+}
+
+.carousel-caption {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    left: 0;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    outline: none !important;
+    border: 2px solid var(--themeProjectPrimary);
+}
+
+.form-control[type=number]::-webkit-inner-spin-button, .form-control[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+
+@media screen and (max-width:992px) {
+    .img-partner {
+        max-width: 100px;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-wrap-footer {
+        border: 0px;
+    }
+}

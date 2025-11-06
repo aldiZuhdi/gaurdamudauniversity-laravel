@@ -1,0 +1,210 @@
+.img-filter {
+    filter: brightness(0.4);
+}
+
+.img-medicine {
+    background: url(../assets/images/faculty-medicine.jpg);
+    background-size: cover;
+    background-position: start;
+    background-repeat: no-repeat;
+}
+
+.img-law {
+    background: url(../assets/images/faculty-law.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-fisip {
+    background: url(../assets/images/faculty-political-science.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-informatic {
+    background: url(../assets/images/faculty-informatic.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-communications {
+    background: url(../assets/images/faculty-communications.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-overview-medicine {
+    background: url(../assets/images/learning\ language.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-overview-law {
+    background: url(../assets/images/po-law.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-overview-politic {
+    background: url(../assets/images/po-fisip.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-overview-informatic {
+    background: url(../assets/images/po-informatic.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-overview-communications {
+    background: url(../assets/images/po-communications.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-ps-medicine {
+    background: url(../assets/images/studies.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-act-medicine {
+    background: url(../assets/images/ampoul.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-act-law {
+    background: url(../assets/images/sa-law.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-act-informatic {
+    background: url(../assets/images/sa-informatic.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-act-fisip {
+    background: url(../assets/images/sa-fisip.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img-act-communications {
+    background: url(../assets/images/sa-communications.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.grid-program {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.grid-program .left {
+    order: 1;
+}
+.grid-program .right {
+    order: 2;
+}
+
+.grid-program:nth-child(even) .left {
+    order: 2;
+}
+.grid-program:nth-child(even) .right {
+    order: 1;
+}
+
+.lecturer-bio {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+}
+
+.dfbg {
+    aspect-ratio: 1/1;
+}
+
+.mnft {
+    background: url(../assets/images/nadhif.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.amz {
+    background: url(../assets/images/aldi.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.fai {
+    background: url(../assets/images/fahri.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.rpr {
+    background: url(../assets/images/reihan.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.ar {
+    background: url(../assets/images/adit.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+@media screen and (max-width: 1024px) {
+    #heroSection {
+        max-height: 200px;
+    }
+    .card-wrap {
+        flex-direction: column;
+    }
+    .img-medicine {
+        background-position: center;
+    }
+
+    .grid-program {
+        background-color: var(--themeProjectGrey);
+        grid-template-columns: 1fr;
+        grid-template-rows: 250px auto;
+    }
+
+    .grid-program .right {
+        order: 1;
+    }
+
+    .grid-program .left {
+        order: 2;
+    }
+
+    .lecturer-bio {
+        grid-template-columns: 1fr;
+    }
+}

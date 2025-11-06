@@ -1,0 +1,45 @@
+.container-fluid {
+    width: 100% !important;
+    height: 100vh !important;
+    background: url(../../assets/images/lib.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.content-control {
+    max-width: 450px;
+    min-width: 280px;
+    background: rgba(255, 255, 255, 0.45);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 1);
+}
+
+.form-group:nth-child(2), .form-group:nth-child(3) {
+    border-bottom: 2px solid var(--themeProjectPrimary);
+}
+
+.form-control {
+    color: var(--themeProjectAccent) !important ;
+    background-color: transparent !important;
+    border: none !important;
+}
+
+#togglePassword {
+    cursor: pointer;
+}
+
+#toggleEye {
+    display: flex;
+}
+
+#toggleEyeSlash {
+    display: none;
+    right: -1.5px;
+    
+    padding-left: 10px !important;
+    /* background-color: aqua; */
+}

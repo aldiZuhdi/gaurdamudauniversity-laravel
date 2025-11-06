@@ -1,0 +1,97 @@
+body {
+    overflow-x: hidden;
+}
+
+aside {
+    width: 0px;
+    overflow: hidden;
+    transition: .1s ease-in-out;
+}
+
+.class-top {
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+}
+
+.user-button {
+    transition: .1s ease-in-out;
+    &:hover {
+        color: var(--themeProjectPrimaryLight);
+    }
+}
+
+.sidebar-link {
+    transition: .15s ease-in-out;
+    &:hover {
+        background-color: var(--themeProjectPrimaryLight);
+    }
+}
+.sidebar-link:hover .icon-wrapper {
+    background-color: var(--themeProjectAccent) !important;
+    color: var(--themeProjectPrimaryLight) !important;
+}
+.sidebar-link:hover .text-link {
+    color: var(--themeProjectAccent) !important;
+}
+
+
+.icon-wrapper {
+    width: 30px;
+    height: 30px;
+    transition: .15s ease-in-out;
+}
+
+.img-user {
+    width: 40px !important;
+    height: 40px !important;
+}
+
+.user-account {
+    height: 100%;
+}
+
+#toggleSidebar {
+    width: 30px;
+    height: 30px;
+    transition: .15s ease-in-out;
+    &:hover {
+        background-color: var(--themeProjectPrimaryLight);
+        border-color: var(--themeProjectPrimaryLight) !important;
+        color: var(--themeProjectAccent);
+    }
+}
+
+.table-list {
+    border-collapse: collapse;
+    border: none;
+}
+
+th, td {
+    text-align: start;
+}
+
+th {
+    background-color: var(--themeProjectGrey);
+}
+
+tr:nth-child(even) {
+    background-color: var(--themeProjectGrey);
+}
+
+#closeTab {
+    display: none !important;
+}
+
+
+@media screen and (max-width:1024px) {
+    aside {
+        position: absolute;
+    }
+
+    #closeTab {
+        display: flex !important;
+        width: 30px !important;
+        height: 30px !important;
+    }
+}
+

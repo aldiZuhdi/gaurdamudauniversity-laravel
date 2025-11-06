@@ -1,0 +1,56 @@
+.container {
+    max-width: 100%;
+}
+
+.fac-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.card.cf {
+    border-radius: 0px !important;
+    /* overflow: hidden; */
+    border: none;
+}
+
+.card-img-facility {
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(70%);
+    transition: .3s ease-in-out;
+}
+
+.card-img-top {
+    transition: .3s ease-in-out;
+}
+
+.card.cf:hover .card-img-top {
+    scale: 105%;
+}
+.card.cf:hover .card-img-facility {
+    filter: brightness(40%);
+}
+
+.popup {
+    width: 300px;
+    position: absolute;
+    display: none;
+    transform: translate(10px, 10px);
+    pointer-events: none; /* Biar nggak ganggu hover */
+    z-index: 999;
+}
+
+@media screen and (max-width:1024px) {
+    .fac-wrap {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .fac-wrap {
+        grid-template-columns: 1fr;
+    }
+}
+
